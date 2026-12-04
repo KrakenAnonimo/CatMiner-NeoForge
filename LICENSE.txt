@@ -1,0 +1,10 @@
+Cat Miner
+Copyright (c) 2026 Lanvexplayz. All Rights Reserved.
+
+You may download and use this add-on for personal play, and show it in videos
+and streams with credit to Lanvexplayz.
+
+You may not re-upload, redistribute, sell, or modify and share this add-on or
+its files without written permission from Lanvexplayz.
+
+This is an unofficial add-on. It is not approved by or associated with Mojang or Microsoft.
